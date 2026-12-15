@@ -30,3 +30,11 @@
 "ACL":
   url: https://aclanthology.org/
   color: "#ED1C24"
+
+"EMNLP":
+  url: https://aclanthology.org/
+  color: "#ED1C24"
+
+"ICLR":
+  url: https://iclr.cc/
+  color: "#25C3EA"
